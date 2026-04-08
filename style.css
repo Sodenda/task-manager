@@ -1,0 +1,24 @@
+<template>
+  <section class="card">
+    <h2>About the Productivity Methodology</h2>
+    <p>
+      This app uses a simple system called <strong>Signal Flow</strong>. The idea is that not all work is loud in the same way.
+      Some tasks are urgent, some are routine, and some only matter because they belong to the same life category. Instead of
+      dumping everything into one flat list, the dashboard asks for three things up front: a title, a priority, and a category.
+      That small act of labeling turns a messy pile into a readable signal.
+    </p>
+    <p>
+      The workflow is built around momentum. Active tasks stay visible, completed tasks can be reviewed, and search helps the
+      user find what matters without scrolling through clutter. The summary panel shows how much work exists and how much has
+      already been cleared, which gives quick feedback without overcomplicating the interface.
+    </p>
+    <p>
+      The optional Focus Mode adds a 25-minute Pomodoro timer to individual tasks. That means concentration is attached to a
+      specific item rather than floating as a generic stopwatch. In practice, the method encourages a rhythm of classify,
+      execute, finish, and review.
+    </p>
+  </section>
+</template>
+
+<script setup>
+</script>
